@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Custom animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Priority badges */
+.badge-critical {
+  @apply bg-red-100 text-red-800 border-red-200;
+}
+
+.badge-high {
+  @apply bg-orange-100 text-orange-800 border-orange-200;
+}
+
+.badge-medium {
+  @apply bg-yellow-100 text-yellow-800 border-yellow-200;
+}
+
+.badge-low {
+  @apply bg-blue-100 text-blue-800 border-blue-200;
+}
+
+/* Status badges */
+.badge-todo {
+  @apply bg-gray-100 text-gray-800 border-gray-200;
+}
+
+.badge-in-progress {
+  @apply bg-primary-100 text-primary-800 border-primary-200;
+}
+
+.badge-done {
+  @apply bg-green-100 text-green-800 border-green-200;
+}
+
+/* Type badges */
+.badge-bug {
+  @apply bg-red-100 text-red-800 border-red-200;
+}
+
+.badge-feature {
+  @apply bg-purple-100 text-purple-800 border-purple-200;
+}
+
+.badge-enhancement {
+  @apply bg-blue-100 text-blue-800 border-blue-200;
+}
+
+.badge-task {
+  @apply bg-cyan-100 text-cyan-800 border-cyan-200;
+}
